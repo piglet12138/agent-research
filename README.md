@@ -78,7 +78,17 @@
 
 B 组在 2 道题上赢了 Claude.ai（魔方推理、文章统计）。样本太小不能下结论，但它指向一个有意思的设计权衡：Claude.ai 倾向让模型自己推理，B 组更"工具优先"——在需要硬验证的题上，工具优先反而胜出。**"更像 Claude.ai" ≠ "永远更好"。**
 
-> 完整的实验分析见 [博客文章](agent_harness_eval_blog.md)。
+> 完整的实验分析见博客：[用 30 道题量化我和 Claude.ai 的差距](https://sg.yaoyuheng2001.me/posts/agent-harness-eval/)。
+>
+> 方法论白皮书：[Agent Harness 工程化白皮书](https://sg.yaoyuheng2001.me/posts/agent-harness/)。
+
+## 相关文章
+
+| 文章 | 内容 |
+|------|------|
+| [Agent Harness 工程化白皮书](https://sg.yaoyuheng2001.me/posts/agent-harness/) | 系统拆解 Claude.ai 与 Claude Code 的 harness 设计，提出 eval 驱动迭代方法论 |
+| [用 30 道题量化我和 Claude.ai 的差距](https://sg.yaoyuheng2001.me/posts/agent-harness-eval/) | 本仓库实验的完整分析：三组对比、逐题归因、改进路线 |
+| [Lite Claude UI](https://sg.yaoyuheng2001.me/posts/lite-claude-ui/) | B 组 harness 的实现：轻量 AI Agent 工作台 |
 
 ## 快速复现
 
