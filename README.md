@@ -2,11 +2,15 @@
 
 **不是比模型，是比 Harness。**
 
-大部分 AI benchmark 做的是固定 harness、比较不同模型。这个项目反过来：**固定模型，比较不同 harness 的设计对 agent 能力的影响有多大。**
+大部分 AI benchmark 做的事情是：固定 harness，把不同的模型插上去跑分。但 agent 的实际表现 = 模型 × harness。如果你手搓了一个 agent，你需要回答的问题不是"我用的模型强不强"，而是：
+
+> **我的 harness 设计，到底兑现了模型多少潜力？**
+
+这个项目就是用来回答这个问题的。固定模型，比较不同 harness。用数据说话。
 
 ## 核心结论
 
-在同一个基座模型 (Claude Sonnet) 上，不同的 harness 设计导致了 **0% → 37% → 80%** 的性能差异。
+在同一个基座模型 (Claude Sonnet) 上，不同的 harness 设计导致了 **0% → 37% → 80%** 的性能差异：
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -68,11 +72,13 @@
 工具调用 6-9 次:  ████░░░░░░░░░░░░░░░░  14% 通过
 ```
 
-搜索越多，通过率越低。不是搜索没用，而是 **搜了很多轮还没找到答案 = 搜索策略已经偏了**。
+搜索越多，通过率越低。不是搜索没用，而是 **搜了很多轮还没找到答案 = 搜索策略已经偏了**。当前 harness 缺乏"及时止损"机制。
 
 ### 4. 自搭 Harness 也有赢的时候
 
-B 组在 2 道题上赢了 Claude.ai（魔方推理、文章统计），说明 harness 设计在某些场景可以超越官方实现。
+B 组在 2 道题上赢了 Claude.ai（魔方推理、文章统计）。样本太小不能下结论，但它指向一个有意思的设计权衡：Claude.ai 倾向让模型自己推理，B 组更"工具优先"——在需要硬验证的题上，工具优先反而胜出。**"更像 Claude.ai" ≠ "永远更好"。**
+
+> 完整的实验分析见 [博客文章](agent_harness_eval_blog.md)。
 
 ## 快速复现
 
@@ -118,9 +124,13 @@ cp .env.example .env
 
 ## 替换你自己的 Harness
 
+这个框架设计成可以插拔 harness 的：
+
 1. 修改 `scripts/harness_runner.mjs` 中的 `agenticSystemPrompt` 和 `tools`
-2. 或者写一个新的 runner（只要输出兼容 JSON 格式）
-3. 运行 `./scripts/run.sh --group b --all` 比较
+2. 或者写一个全新的 runner（只要输出兼容 JSON：`{ result, input_tokens, output_tokens, duration_seconds, tool_trace }`)
+3. 运行 `./scripts/run.sh --group b --all` 即可和 baseline 对比
+
+改一行 system prompt 可能值好几个百分点。改搜索引擎可能值十几个点。这就是这套框架要帮你回答的问题：**改了什么、涨了多少、还差在哪。**
 
 ## 数据集来源
 
