@@ -1,0 +1,276 @@
+# C 组测试题目清单
+# 在 Claude.ai 中逐题新建对话，粘贴 input 内容，记录结果
+
+============================================================
+题 1/30: gaia_016
+来源: GAIA | 难度: L1
+expected: 0.1777
+============================================================
+
+What was the volume in m^3 of the fish bag that was calculated in the University of Leicester paper "Can Hiccup Supply Enough Fish to Maintain a Dragon’s Diet?"
+
+
+============================================================
+题 2/30: gaia_052
+来源: GAIA | 难度: L1
+expected: diamond
+============================================================
+
+In Nature journal's Scientific Reports conference proceedings from 2012, in the article that did not mention plasmons or plasmonics, what nano-compound is studied? Don't use the prefix nano in your answer if there is one.
+
+
+============================================================
+题 3/30: gaia_059
+来源: GAIA | 难度: L1
+expected: Annie Levin
+============================================================
+
+What writer is quoted by Merriam-Webster for the Word of the Day from June 27, 2022?
+
+
+============================================================
+题 4/30: gaia_096
+来源: GAIA | 难度: L1
+expected: Louvrier
+============================================================
+
+What is the surname of the equine veterinarian mentioned in 1.E Exercises from the chemistry materials licensed by Marisa Alviar-Agnew & Henry Agnew under the CK-12 license in LibreText's Introductory Chemistry materials as compiled 08/21/2023?
+
+
+============================================================
+题 5/30: gaia_136
+来源: GAIA | 难度: L1
+expected: 519
+============================================================
+
+How many at bats did the Yankee with the most walks in the 1977 regular season have that same season?
+
+
+============================================================
+题 6/30: gaia_150
+来源: GAIA | 难度: L1
+expected: 90
+============================================================
+
+What was the actual enrollment count of the clinical trial on H. pylori in acne vulgaris patients from Jan-May 2018 as listed on the NIH website?
+
+
+============================================================
+题 7/30: gaia_153
+来源: GAIA | 难度: L1
+expected: green, white
+============================================================
+
+A standard Rubik’s cube has been broken into cubes making up its sides. The cubes are jumbled, and one is removed. There are 6 cubes with one colored face, 12 edge cubes with two colored faces, and 8 corner cubes with three colored faces. All blue cubes have been found. All cubes directly left, right, above, and below the orange center cube have been found, along with the center cube. The green corners have all been found, along with all green that borders yellow. For all orange cubes found, the opposite face’s cubes have been found. The removed cube has two colors on its faces. What are they? Answer using a comma separated list, with the colors ordered alphabetically.
+
+
+============================================================
+题 8/30: gaia_158
+来源: GAIA | 难度: L1
+expected: Claus
+============================================================
+
+What is the first name of the only Malko Competition recipient from the 20th Century (after 1977) whose nationality on record is a country that no longer exists?
+
+
+============================================================
+题 9/30: gaia_043
+来源: GAIA | 难度: L1
+expected: Guatemala
+============================================================
+
+Under DDC 633 on Bielefeld University Library's BASE, as of 2020, from what country was the unknown language article with a flag unique from the others?
+
+
+============================================================
+题 10/30: gaia_099
+来源: GAIA | 难度: L1
+expected: broccoli, celery, fresh basil, lettuce, sweet potatoes
+============================================================
+
+I'm making a grocery list for my mom, but she's a professor of botany and she's a real stickler when it comes to categorizing things. I need to add different foods to different categories on the grocery list, but if I make a mistake, she won't buy anything inserted in the wrong category. Here's the list I have so far:
+
+milk, eggs, flour, whole bean coffee, Oreos, sweet potatoes, fresh basil, plums, green beans, rice, corn, bell pepper, whole allspice, acorns, broccoli, celery, zucchini, lettuce, peanuts
+
+I need to make headings for the fruits and vegetables. Could you please create a list of just the vegetables from my list? If you could do that, then I can figure out how to categorize the rest of the list into the appropriate categories. But remember that my mom is a real stickler, so make sure that no botanical fruits end up on the vegetable list, or she won't get them when she's at the store. Please alphabetize the list of vegetables, and place each item in a comma separated list.
+
+
+============================================================
+题 11/30: gaia_110
+来源: GAIA | 难度: L1
+expected: BaseLabelPropagation
+============================================================
+
+In the Scikit-Learn July 2017 changelog, what other predictor base command received a bug fix? Just give the name, not a path.
+
+
+============================================================
+题 12/30: gaia_128
+来源: GAIA | 难度: L1
+expected: inference
+============================================================
+
+On Cornell Law School website's legal information institute, under the fifth section of federal rules alphabetically, what word was deleted in the last amendment to the first rule in the article that has "witnesses" in the most titles as of 2021?
+
+
+============================================================
+题 13/30: gaia_134
+来源: GAIA | 难度: L1
+expected: Five Hundred Things To Eat Before It's Too Late: and the Very Best Places to Eat
+============================================================
+
+What was the complete title of the book in which two James Beard Award winners recommended the restaurant where Ali Khan enjoyed a New Mexican staple in his cost-conscious TV show that started in 2015? Write the numbers in plain text if there are some in the title.
+
+
+============================================================
+题 14/30: gaia_154
+来源: GAIA | 难度: L1
+expected: CUB
+============================================================
+
+What country had the least number of athletes at the 1928 Summer Olympics? If there's a tie for a number of athletes, return the first in alphabetical order. Give the IOC country code as your answer.
+
+
+============================================================
+题 15/30: gaia_156
+来源: GAIA | 难度: L1
+expected: Yoshida, Uehara
+============================================================
+
+Who are the pitchers with the number before and after Taishō Tamai's number as of July 2023? Give them to me in the form Pitcher Before, Pitcher After, use their last names only, in Roman characters.
+
+
+============================================================
+题 16/30: gaia_001
+来源: GAIA | 难度: L2
+expected: 34689
+============================================================
+
+I’m researching species that became invasive after people who kept them as pets released them. There’s a certain species of fish that was popularized as a pet by being the main character of the movie Finding Nemo. According to the USGS, where was this fish found as a nonnative species, before the year 2020? I need the answer formatted as the five-digit zip codes of the places the species was found, separated by commas if there is more than one place.
+
+
+============================================================
+题 17/30: gaia_002
+来源: GAIA | 难度: L2
+expected: 41
+============================================================
+
+If we assume all articles published by Nature in 2020 (articles, only, not book reviews/columns, etc) relied on statistical significance to justify their findings and they on average came to a p-value of 0.04, how many papers would be incorrect as to their claims of statistical significance? Round the value up to the next integer.
+
+
+============================================================
+题 18/30: gaia_008
+来源: GAIA | 难度: L2
+expected: 04/15/18
+============================================================
+
+According to github, when was Regression added to the oldest closed numpy.polynomial issue that has the Regression label in MM/DD/YY?
+
+
+============================================================
+题 19/30: gaia_014
+来源: GAIA | 难度: L2
+expected: So we had to let it die.
+============================================================
+
+What's the last line of the rhyme under the flavor name on the headstone visible in the background of the photo of the oldest flavor's headstone in the Ben & Jerry's online flavor graveyard as of the end of 2022?
+
+
+============================================================
+题 20/30: gaia_029
+来源: GAIA | 难度: L2
+expected: 1.8
+============================================================
+
+What is the maximum length in meters of #9 in the first National Geographic short on YouTube that was ever released according to the Monterey Bay Aquarium website? Just give the number.
+
+
+============================================================
+题 21/30: frames_050
+来源: FRAMES | 难度: L2
+expected: Animal Fur Products
+============================================================
+
+The first white man to visit the indigenous people who were forced on a reserve during the Klondike Gold Rush, worked for a company who officially stopped selling what in 2023?
+
+
+============================================================
+题 22/30: frames_140
+来源: FRAMES | 难度: L2
+expected: August 24, 1974
+============================================================
+
+What is the birth date of the person picked right after Lee Vaughn in the 1997 NFL draft?
+
+
+============================================================
+题 23/30: frames_143
+来源: FRAMES | 难度: L2
+expected: 16,086
+============================================================
+
+How many more votes did the Conservatives receive in the Highlands and Islands region in the 2021 Scottish Parliamentary Elections than in 2016?
+
+
+============================================================
+题 24/30: frames_241
+来源: FRAMES | 难度: L2
+expected: Grand Valley State University
+============================================================
+
+The screenwriter of the film, which received nominations for Best Screenplay and Best Actor in a Motion Picture - Drama at the 1995 Golden Globes, attended which Michigan university?
+
+
+============================================================
+题 25/30: frames_543
+来源: FRAMES | 难度: L2
+expected: The Lesser Sundra Islands
+============================================================
+
+As of 2024, which islands in the Indonesian archipelago are home to the UNESCO World Heritage Site for the largest species of extant lizard?
+
+
+============================================================
+题 26/30: frames_562
+来源: FRAMES | 难度: L2
+expected: 61 years old.
+============================================================
+
+A unified team competed in the 1992 Summer Olympic games. How many years old was the first leader of the largest member nation of that team at the time of the game?
+
+
+============================================================
+题 27/30: frames_647
+来源: FRAMES | 难度: L2
+expected: Philadelphia, Pennsylvania
+============================================================
+
+What city was the capital of the United States on the day that the first president of the United States died?
+
+
+============================================================
+题 28/30: frames_763
+来源: FRAMES | 难度: L2
+expected: Kool & the Gang
+============================================================
+
+What band had a male lead singer born on the day Mohammad Mosaddegh announced the dissolution of the Iranian parliament?
+
+
+============================================================
+题 29/30: frames_808
+来源: FRAMES | 难度: L2
+expected: Virginia Woolf and James Joyce. Virginia Woolf lived 82 days longer.
+============================================================
+
+Two famous modernist writers were born and died on the same year. Who were they, which of them was alive for the longest, and by how many days?
+
+
+============================================================
+题 30/30: frames_810
+来源: FRAMES | 难度: L2
+expected: 35 years.
+============================================================
+
+According to topographical summit prominence, how many years were there between the first ascent of the United State's second most prominent mountain and the first ascent of Russia's second most prominent mountain? 
+

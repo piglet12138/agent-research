@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_143",
+  "status": "FAIL",
+  "expected": "16,086",
+  "answer": "让我直接抓取Wikipedia的API来获取完整页面文本。",
+  "tokens_in": 400,
+  "tokens_out": 1127,
+  "duration": 54,
+  "tool_calls": 9
+}

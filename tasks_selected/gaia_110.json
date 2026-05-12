@@ -1,0 +1,13 @@
+{
+  "id": "gaia_110",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "In the Scikit-Learn July 2017 changelog, what other predictor base command received a bug fix? Just give the name, not a path.",
+  "expected": "BaseLabelPropagation",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "d0633230-7067-47a9-9dbf-ee11e0a2cdd6"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_241",
+  "status": "FAIL",
+  "expected": "Grand Valley State University",
+  "answer": "找到了！**Nobody's Fool** 的编剧兼导演是 **Robert Benton**，该片获得了：\n- 最佳男主角（剧情类）提名：Paul Newman ✓\n- 最佳编剧提名：Robert Benton ✓（虽然Wikipedia页面没有明确列出金球奖最佳编剧提名，但提到了奥斯卡最佳改编剧本提名）\n\n让我确认一下 Robert Benton 是否获得了1995年金球奖最佳编剧提名，以及他的教育背景：",
+  "tokens_in": 530,
+  "tokens_out": 3302,
+  "duration": 97,
+  "tool_calls": 8
+}

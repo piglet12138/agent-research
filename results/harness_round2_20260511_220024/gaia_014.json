@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_014",
+  "status": "FAIL",
+  "expected": "So we had to let it die.",
+  "answer": "文字页面没有图片的描述信息。我需要找到那张实际的**照片**——这是一张展示Dastardly Mash墓碑的图片，背景中可见其他墓碑。让我查找该页面的图片URL，或搜索这张特定照片。",
+  "tokens_in": 122,
+  "tokens_out": 1350,
+  "duration": 63,
+  "tool_calls": 8
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_647",
+  "status": "FAIL",
+  "expected": "Philadelphia, Pennsylvania",
+  "answer": "信息已经足够，直接回答。\n\n**关键事实梳理：**\n\n- 美国第一任总统：**乔治·华盛顿**\n- 华盛顿去世日期：**1799年12月14日**\n- 美国首都迁至华盛顿特区的时间：**1800年**（国会于1800年11月正式迁入）\n\n1799年12月14日华盛顿去世时，美国的首都尚未迁往华盛顿特区。当时的首都是**费城（Philadelphia）**——费城自1790年起担任临时首都，直到1800年才将政府职能移交给新建的华盛顿特区。\n\n华盛顿本人去世于弗吉尼亚州的庄园芒特弗农（Mount Vernon），彼时费城仍是合法的联邦首都。\n\nFINAL ANSWER: 费城（Philadelphia）",
+  "tokens_in": 1604,
+  "tokens_out": 371,
+  "duration": 14,
+  "tool_calls": 1
+}

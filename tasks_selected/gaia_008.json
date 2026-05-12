@@ -1,0 +1,13 @@
+{
+  "id": "gaia_008",
+  "source": "GAIA",
+  "category": "gaia_L2",
+  "input": "According to github, when was Regression added to the oldest closed numpy.polynomial issue that has the Regression label in MM/DD/YY?",
+  "expected": "04/15/18",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2",
+  "gaia_task_id": "7619a514-5fa8-43ef-9143-83b66a43d7a4"
+}

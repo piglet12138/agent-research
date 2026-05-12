@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_808",
+  "status": "FAIL",
+  "expected": "Virginia Woolf and James Joyce. Virginia Woolf lived 82 days longer.",
+  "answer": "## 答案解析\n\n这两位现代主义文学巨匠是 **James Joyce（詹姆斯·乔伊斯）** 和 **Virginia Woolf（弗吉尼亚·伍尔夫）**。\n\n### 生卒年月\n\n**James Joyce**\n- 生：1882年2月2日，都柏林\n- 卒：1941年1月13日，苏黎世\n- 享年58岁，共21,529天\n\n**Virginia Woolf**\n- 生：1882年1月25日，伦敦\n- 卒：1941年3月28日，英格兰苏塞克斯\n- 享年59岁，共21,611天\n\n### 寿命对比\n\n**Virginia Woolf 活得更长，比 Joyce 多活了 82 天。**\n\n### 文学地位\n\n两人都是20世纪现代主义文学运动的核心人物：\n\n**Joyce** 以《尤利西斯》和《芬尼根的守灵夜》革新了小说叙事，运用意识流、复杂的象征网络、双关语和造词实验，彻底改变了英语文学的可能性。\n\n**Woolf** 则通过《达洛维夫人》《到灯塔去》等作品探索意识、时间与性别，同时以《一间自己的房间》成为女性主义文学批评的奠基之作。她在1941年3月28日投河自尽，结束了与抑郁症长期抗争的一生。\n\n巧合的是，两人不仅同年生、同年死，还都在1941年初相继离世——Joyce死于1月，Woolf死于3月，相隔仅74天。\n\nFINAL ANSWER: Virginia Woolf，82天",
+  "tokens_in": 225,
+  "tokens_out": 996,
+  "duration": 39,
+  "tool_calls": 4
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gaia_029",
+  "source": "GAIA",
+  "category": "gaia_L2",
+  "input": "What is the maximum length in meters of #9 in the first National Geographic short on YouTube that was ever released according to the Monterey Bay Aquarium website? Just give the number.",
+  "expected": "1.8",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2",
+  "gaia_task_id": "8b3379c0-0981-4f5b-8407-6444610cb212"
+}

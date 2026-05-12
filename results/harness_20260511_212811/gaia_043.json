@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_043",
+  "status": "FAIL",
+  "expected": "Guatemala",
+  "answer": "让我搜索这个具体问题的相关信息。",
+  "tokens_in": 1857,
+  "tokens_out": 903,
+  "duration": 56,
+  "tool_calls": 9
+}

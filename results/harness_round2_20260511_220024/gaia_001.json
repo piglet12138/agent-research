@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_001",
+  "status": "PASS",
+  "expected": "34689",
+  "answer": "信息已经足够。\n\nUSGS 的 NAS 数据库显示，小丑鱼（*Amphiprion ocellaris*，即《海底总动员》主角 Nemo 的原型）在 2020 年之前作为非本地物种被发现的记录只有一条：\n\n- **2018年7月**，在佛罗里达州 Pinellas 县的 **Fred Howard Park** 采集到一条个体。\n\n该地点位于佛罗里达州 Tarpon Springs 市的 Fred Howard Park，其邮政编码为 **34689**。\n\nFINAL ANSWER: 34689",
+  "tokens_in": 156,
+  "tokens_out": 224,
+  "duration": 19,
+  "tool_calls": 1
+}

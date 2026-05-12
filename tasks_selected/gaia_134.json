@@ -1,0 +1,13 @@
+{
+  "id": "gaia_134",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "What was the complete title of the book in which two James Beard Award winners recommended the restaurant where Ali Khan enjoyed a New Mexican staple in his cost-conscious TV show that started in 2015? Write the numbers in plain text if there are some in the title.",
+  "expected": "Five Hundred Things To Eat Before It's Too Late: and the Very Best Places to Eat Them",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "dc22a632-937f-4e6a-b72f-ba0ff3f5ff97"
+}

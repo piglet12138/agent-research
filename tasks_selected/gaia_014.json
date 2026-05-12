@@ -1,0 +1,13 @@
+{
+  "id": "gaia_014",
+  "source": "GAIA",
+  "category": "gaia_L2",
+  "input": "What's the last line of the rhyme under the flavor name on the headstone visible in the background of the photo of the oldest flavor's headstone in the Ben & Jerry's online flavor graveyard as of the end of 2022?",
+  "expected": "So we had to let it die.",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2",
+  "gaia_task_id": "624cbf11-6a41-4692-af9c-36b3e5ca3130"
+}

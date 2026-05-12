@@ -1,0 +1,12 @@
+{
+  "id": "frames_543",
+  "source": "FRAMES",
+  "category": "Tabular reasoning | Multiple constraints",
+  "input": "As of 2024, which islands in the Indonesian archipelago are home to the UNESCO World Heritage Site for the largest species of extant lizard?",
+  "expected": "The Lesser Sundra Islands",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

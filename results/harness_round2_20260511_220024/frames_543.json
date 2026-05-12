@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_543",
+  "status": "FAIL",
+  "expected": "The Lesser Sundra Islands",
+  "answer": "The largest extant lizard is the Komodo dragon (*Varanus komodoensis*). The UNESCO World Heritage Site protecting it is **Komodo National Park**, inscribed in 1991.\n\nThe park encompasses three major islands:\n\n- **Komodo**\n- **Rinca**\n- **Padar**\n\nPlus the surrounding smaller islands and marine areas, all located in the Lesser Sunda Islands of Indonesia (between Sumbawa and Flores).\n\nFINAL ANSWER: Komodo, Rinca, and Padar (within Komodo National Park, Indonesia)",
+  "tokens_in": 11,
+  "tokens_out": 125,
+  "duration": 5,
+  "tool_calls": 0
+}

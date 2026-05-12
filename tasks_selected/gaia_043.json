@@ -1,0 +1,13 @@
+{
+  "id": "gaia_043",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "Under DDC 633 on Bielefeld University Library's BASE, as of 2020, from what country was the unknown language article with a flag unique from the others?",
+  "expected": "Guatemala",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "72e110e7-464c-453c-a309-90a95aed6538"
+}

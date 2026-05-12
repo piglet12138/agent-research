@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_140",
+  "status": "FAIL",
+  "expected": "August 24, 1974",
+  "answer": "页面内容在第4轮开始处被截断。页面一直到97顺位。我需要专门搜索第188顺位的球员信息。",
+  "tokens_in": 1557,
+  "tokens_out": 955,
+  "duration": 47,
+  "tool_calls": 7
+}

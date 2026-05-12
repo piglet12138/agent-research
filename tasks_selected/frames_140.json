@@ -1,0 +1,12 @@
+{
+  "id": "frames_140",
+  "source": "FRAMES",
+  "category": "Temporal reasoning",
+  "input": "What is the birth date of the person picked right after Lee Vaughn in the 1997 NFL draft?",
+  "expected": "August 24, 1974",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

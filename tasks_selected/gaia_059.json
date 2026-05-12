@@ -1,0 +1,13 @@
+{
+  "id": "gaia_059",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "What writer is quoted by Merriam-Webster for the Word of the Day from June 27, 2022?",
+  "expected": "Annie Levin",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "5188369a-3bbe-43d8-8b94-11558f909a08"
+}

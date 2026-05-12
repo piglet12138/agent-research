@@ -1,0 +1,13 @@
+{
+  "id": "gaia_158",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "What is the first name of the only Malko Competition recipient from the 20th Century (after 1977) whose nationality on record is a country that no longer exists?",
+  "expected": "Claus",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "5a0c1adf-205e-4841-a666-7c3ef95def9d"
+}

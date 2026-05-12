@@ -1,0 +1,13 @@
+{
+  "id": "gaia_002",
+  "source": "GAIA",
+  "category": "gaia_L2",
+  "input": "If we assume all articles published by Nature in 2020 (articles, only, not book reviews/columns, etc) relied on statistical significance to justify their findings and they on average came to a p-value of 0.04, how many papers would be incorrect as to their claims of statistical significance? Round the value up to the next integer.",
+  "expected": "41",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2",
+  "gaia_task_id": "04a04a9b-226c-43fd-b319-d5e89743676f"
+}

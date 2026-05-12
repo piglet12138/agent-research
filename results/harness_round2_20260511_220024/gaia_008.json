@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_008",
+  "status": "FAIL",
+  "expected": "04/15/18",
+  "answer": "GitHub API 返回0结果，可能是标签名称不完全匹配。让我先查一下 numpy 仓库实际存在的标签。",
+  "tokens_in": 280,
+  "tokens_out": 1468,
+  "duration": 46,
+  "tool_calls": 8
+}

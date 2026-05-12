@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_136",
+  "status": "PASS",
+  "expected": "519",
+  "answer": "从MLB.com的数据中，我已经可以直接找到答案。\n\n**分析过程：**\n\n查看1977年纽约洋基队常规赛的保送（BB）数据排名：\n\n| 球员 | BB（四坏保送） | AB（打席数） |\n|---|---|---|\n| Roy White | **75** | 519 |\n| Reggie Jackson | 74 | 525 |\n| Graig Nettles | 68 | 589 |\n| Willie Randolph | 64 | 551 |\n\n**Roy White** 以 **75次保送** 位居全队第一，是1977年洋基队常规赛保送数最多的球员。\n\n同年，Roy White 的正式打数（At Bats）为 **519**。\n\nFINAL ANSWER: 519",
+  "tokens_in": 5,
+  "tokens_out": 353,
+  "duration": 16,
+  "tool_calls": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "frames_810",
+  "source": "FRAMES",
+  "category": "Multiple constraints | Temporal reasoning",
+  "input": "According to topographical summit prominence, how many years were there between the first ascent of the United State's second most prominent mountain and the first ascent of Russia's second most prominent mountain? ",
+  "expected": "35 years.",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

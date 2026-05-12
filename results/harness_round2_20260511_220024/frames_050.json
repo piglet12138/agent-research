@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_050",
+  "status": "PASS",
+  "expected": "Animal Fur Products",
+  "answer": "信息已经足够，可以完整回答这个问题了。\n\n**推理链条：**\n\n1. **被强制迁入保留地的原住民**：是 **Hän 人**（汉族原住民），他们在克朗代克淘金热期间被强制迁出道森城附近的土地，安置在下游的保留地。\n\n2. **第一个进入汉族原住民领地的白人**：根据维基百科 Hän 词条明确记载：\n> *\"In 1851, **Robert Campbell** from the **Hudson's Bay Company** became the first white man known to have entered Han territory, when he traveled from Fort Selkirk to Fort Yukon.\"*\n\n   即 **Robert Campbell**，1851年代表**哈德逊湾公司（Hudson's Bay Company，HBC）**进入汉族领地。\n\n3. **哈德逊湾公司在2023年停止销售什么**：根据搜索结果中 HBC 维基百科页面明确写道：\n> *\"In 2023, Hudson's Bay officially stopped selling **animal fur products**.\"*\n\n**完整答案：**\n\nRobert Campbell 是第一个进入 Hän 原住民领地的白人，他为**哈德逊湾公司（Hudson's Bay Company）**工作。该公司于 **2023年正式停止销售动物毛皮产品（animal fur products）**。\n\nFINAL ANSWER: Animal fur products（动物毛皮产品）",
+  "tokens_in": 84,
+  "tokens_out": 1236,
+  "duration": 49,
+  "tool_calls": 5
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_154",
+  "status": "FAIL",
+  "expected": "CUB",
+  "answer": "让我直接获取Wikipedia上1928年奥运会参赛国家的完整数据。",
+  "tokens_in": 1880,
+  "tokens_out": 813,
+  "duration": 41,
+  "tool_calls": 8
+}

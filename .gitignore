@@ -1,0 +1,19 @@
+.env
+node_modules/
+*.log
+
+# 原始数据源 (太大, 按需 clone)
+lite-claude-ui/
+tau-bench/
+
+# 全量 task pool (只提交 selected)
+tasks/
+
+# 筛选过程中间结果
+results/baseline_screen_*
+results/baseline_2*
+results/screen2_*
+
+# IDE / OS
+.DS_Store
+.vscode/

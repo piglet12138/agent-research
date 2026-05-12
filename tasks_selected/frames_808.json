@@ -1,0 +1,12 @@
+{
+  "id": "frames_808",
+  "source": "FRAMES",
+  "category": "Numerical reasoning | Multiple constraints | Temporal reasoning",
+  "input": "Two famous modernist writers were born and died on the same year. Who were they, which of them was alive for the longest, and by how many days?",
+  "expected": "Virginia Woolf and James Joyce. Virginia Woolf lived 82 days longer.",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

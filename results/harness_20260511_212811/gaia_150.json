@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_150",
+  "status": "PASS",
+  "expected": "90",
+  "answer": "找到了明确答案。\n\nClinicalTrials.gov 上登记的试验 **NCT03411733**，题为 *\"Prevalence of H. Pylori in Patients With Acne Vulgaris\"*，其关键信息如下：\n\n- **条件**：Helicobacter Pylori Infection + Acne Vulgaris\n- **研究类型**：观察性研究\n- **开始时间**：2017年3月，**完成时间：2018年3月**（即在2018年1–5月窗口内完成）\n- **Enrollment Count**：**90**\n- **Enrollment Type**：**ACTUAL**（实际入组人数，非估计值）\n\nFINAL ANSWER: 90",
+  "tokens_in": 268,
+  "tokens_out": 832,
+  "duration": 37,
+  "tool_calls": 8
+}

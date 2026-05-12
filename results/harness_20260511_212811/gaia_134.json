@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_134",
+  "status": "FAIL",
+  "expected": "Five Hundred Things To Eat Before It's Too Late: and the Very Best Places to Eat Them",
+  "answer": "让我直接搜索关键信息。",
+  "tokens_in": 125,
+  "tokens_out": 1216,
+  "duration": 147,
+  "tool_calls": 9
+}

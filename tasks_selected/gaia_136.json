@@ -1,0 +1,13 @@
+{
+  "id": "gaia_136",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "How many at bats did the Yankee with the most walks in the 1977 regular season have that same season?",
+  "expected": "519",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "3f57289b-8c60-48be-bd80-01f8099ca449"
+}

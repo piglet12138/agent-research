@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_029",
+  "status": "FAIL",
+  "expected": "1.8",
+  "answer": "让我换个角度，直接搜索 Monterey Bay Aquarium 网站上关于 National Geographic YouTube Shorts 的内容。",
+  "tokens_in": 523,
+  "tokens_out": 759,
+  "duration": 42,
+  "tool_calls": 9
+}

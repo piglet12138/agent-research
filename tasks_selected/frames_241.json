@@ -1,0 +1,12 @@
+{
+  "id": "frames_241",
+  "source": "FRAMES",
+  "category": "Tabular reasoning | Multiple constraints",
+  "input": "The screenwriter of the film, which received nominations for Best Screenplay and Best Actor in a Motion Picture - Drama at the 1995 Golden Globes, attended which Michigan university?",
+  "expected": "Grand Valley State University",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

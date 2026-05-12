@@ -1,0 +1,13 @@
+{
+  "id": "gaia_052",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "In Nature journal's Scientific Reports conference proceedings from 2012, in the article that did not mention plasmons or plasmonics, what nano-compound is studied? Don't use the prefix nano in your answer if there is one.",
+  "expected": "diamond",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "b415aba4-4b68-4fc6-9b89-2c812e55a3e1"
+}

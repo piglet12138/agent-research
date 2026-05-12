@@ -1,0 +1,12 @@
+{
+  "id": "frames_763",
+  "source": "FRAMES",
+  "category": "Multiple constraints | Temporal reasoning",
+  "input": "What band had a male lead singer born on the day Mohammad Mosaddegh announced the dissolution of the Iranian parliament?",
+  "expected": "Kool & the Gang",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

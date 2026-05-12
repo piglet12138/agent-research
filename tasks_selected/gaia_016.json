@@ -1,0 +1,13 @@
+{
+  "id": "gaia_016",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "What was the volume in m^3 of the fish bag that was calculated in the University of Leicester paper \"Can Hiccup Supply Enough Fish to Maintain a Dragon’s Diet?\"",
+  "expected": "0.1777",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "5d0080cb-90d7-4712-bc33-848150e917d3"
+}

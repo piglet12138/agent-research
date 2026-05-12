@@ -1,0 +1,12 @@
+{
+  "id": "frames_647",
+  "source": "FRAMES",
+  "category": "Temporal reasoning",
+  "input": "What city was the capital of the United States on the day that the first president of the United States died?",
+  "expected": "Philadelphia, Pennsylvania",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

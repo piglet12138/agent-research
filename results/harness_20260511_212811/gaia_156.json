@@ -1,0 +1,10 @@
+{
+  "task_id": "gaia_156",
+  "status": "FAIL",
+  "expected": "Yoshida, Uehara",
+  "answer": "",
+  "tokens_in": 104,
+  "tokens_out": 574,
+  "duration": 45,
+  "tool_calls": 8
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gaia_154",
+  "source": "GAIA",
+  "category": "gaia_L1",
+  "input": "What country had the least number of athletes at the 1928 Summer Olympics? If there's a tie for a number of athletes, return the first in alphabetical order. Give the IOC country code as your answer.",
+  "expected": "CUB",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L1",
+  "gaia_task_id": "cf106601-ab4f-4af9-b045-5295fe67b37d"
+}

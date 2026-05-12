@@ -1,0 +1,10 @@
+{
+  "task_id": "frames_763",
+  "status": "FAIL",
+  "expected": "Kool & the Gang",
+  "answer": "根据维基百科，摩萨台的公投法令于1953年7月25日颁布，公投结果（议会解散）于**1953年8月12日**宣布。现在我需要确认这个日期，并找出在该日出生的摇滚乐队男主唱。",
+  "tokens_in": 294,
+  "tokens_out": 878,
+  "duration": 54,
+  "tool_calls": 8
+}

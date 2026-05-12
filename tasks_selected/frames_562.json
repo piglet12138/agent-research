@@ -1,0 +1,12 @@
+{
+  "id": "frames_562",
+  "source": "FRAMES",
+  "category": "Numerical reasoning | Multiple constraints | Temporal reasoning",
+  "input": "A unified team competed in the 1992 Summer Olympic games. How many years old was the first leader of the largest member nation of that team at the time of the game?",
+  "expected": "61 years old.",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "frames_050",
+  "source": "FRAMES",
+  "category": "Multiple constraints",
+  "input": "The first white man to visit the indigenous people who were forced on a reserve during the Klondike Gold Rush, worked for a company who officially stopped selling what in 2023?",
+  "expected": "Animal Fur Products",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}

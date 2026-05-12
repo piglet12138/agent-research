@@ -1,0 +1,12 @@
+{
+  "id": "frames_143",
+  "source": "FRAMES",
+  "category": "Numerical reasoning",
+  "input": "How many more votes did the Conservatives receive in the Highlands and Islands region in the 2021 Scottish Parliamentary Elections than in 2016?",
+  "expected": "16,086",
+  "judge": "contains",
+  "tools_needed": [
+    "web_search"
+  ],
+  "difficulty": "L2"
+}
